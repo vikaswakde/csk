@@ -36,7 +36,12 @@ export default defineConfig({
     port: 3000,
     strictPort: true,
     hmr: {
+      host: 'localhost',
+      protocol: 'ws',
       clientPort: 3000,
     },
+  },
+  legacy: {
+    skipWebSocketTokenCheck: true
   },
 })
