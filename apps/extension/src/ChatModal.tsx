@@ -176,7 +176,7 @@ const ChatModal: React.FC<ChatModalProps> = ({ selectedText, pageContext, onClos
         <div className="relative z-10">
         <CardHeader className="flex items-center justify-between gap-3 px-4 border-b">
           <div className="flex items-center gap-2 min-w-0">
-            <CardTitle className="text-sm font-semibold tracking-wide">WebK</CardTitle>
+            <CardTitle className="text-sm font-semibold tracking-wide">Cursor for Websites</CardTitle>
             {domain && (
               <Badge variant="outline" className="ml-1 truncate max-w-[160px] text-[10px] px-2 py-[2px] text-gray-300 ">
                 {domain}
